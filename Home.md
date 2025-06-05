@@ -252,7 +252,7 @@ compatibility, you can compile it on newer systems as well.
 ```
 sudo apt install -y debhelper efibootmgr efitools sbsigntool binutils mokutil dkms systemd udev \
   util-linux gdisk openssl uuid-runtime tpm2-tools fdisk git devscripts build-essential pkg-config \
-  libargon2-dev
+  libargon2-dev moreutils
 
 git clone https://github.com/telekom-mms/sectpmctl.git
 
